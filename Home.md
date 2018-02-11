@@ -1,6 +1,6 @@
 <h1>TableOfContents</h1>
 
-<li>[[Home|#home]]</li>
+<li>Home</li>
 <li>Preliminary Knowledge
 
 <ul><li>What Is An ESC?</li>
