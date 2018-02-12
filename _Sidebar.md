@@ -1,21 +1,21 @@
-<li>Home</li>
-<li>Preliminary Knowledge
+* [Home](#home)
 
-<ul><li>What Is An ESC?</li>
-<li>MOSFETs: An Introduction</li>
-<li>Basic Motor Theory</li>
-<li>Knowing When To Commutate</li></ul></li>
-<li>Required Tools And Equipment</li>
-<li>Hardware
+* [Preliminary Knowledge](#Preliminary Knowledge)
 
-<ul><li>Circuit Elements</li>
-<li>Driving The MOSFETs</li>
-<li>Safety Issues</li></ul></li>
-<li>Software
+  * [What Is An ESC?](#What Is An ESC?)
+  * [MOSFETs: An Introduction](#MOSFETs: An Introduction)
+  * [Basic Motor Theory](#Basic Motor Theory)
+  * [Knowing When To Commutate](#Knowing When To Commutate)
+  * [Required Tools And Equipment](#Required Tools And Equipment)
+  * [Hardware](#Hardware)
 
-<ul><li>Programming The MCU</li>
-<li>Pin Definitions</li>
-<li>Motor Startup Tuning</li>
-<li>Debugging</li></ul></li>
-<li>References</li>
-</ul>
+* [Circuit Elements](#Circuit Elements)
+  * [Driving The MOSFETs](#Driving The MOSFETs)
+  * [Safety Issues](#Safety Issues)
+  * [Software](#Software)
+
+* [Programming The MCU](#Programming The MCU)
+  * [Pin Definitions](#Pin Definitions)
+  * [Motor Startup Tuning](#Motor Startup Tuning)
+  * [Debugging](#Debugging)
+* [References](#References)
