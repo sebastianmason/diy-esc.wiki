@@ -2,10 +2,10 @@
 
 * [Preliminary Knowledge](#preliminary-knowledge)
 
-  * [What Is An ESC?](#what-is-an-esc?)
-  * [MOSFETs: An Introduction](#MOSFETs: An Introduction)
-  * [Basic Motor Theory](#Basic Motor Theory)
-  * [Knowing When To Commutate](#Knowing When To Commutate)
+  * [What Is An ESC?](#what-is-an-esc)
+  * [MOSFETs: An Introduction](#mosfets-an-introduction)
+  * [Basic Motor Theory](#basic-motor-theory)
+  * [Knowing When To Commutate](#Knowing-When-To-Commutate)
   * [Required Tools And Equipment](#Required Tools And Equipment)
   * [Hardware](#Hardware)
 
