@@ -2,7 +2,7 @@
 
 <li>Home</li>
 <li>Preliminary Knowledge
-
+****
 <ul><li>What Is An ESC?</li>
 <li>MOSFETs: An Introduction</li>
 <li>Basic Motor Theory</li>
@@ -37,8 +37,7 @@
 
 <p>This section is for people new to ESCs, or those that need a refresher on basic ESC theory.</p>
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
+***
 <h1>What Is An ESC?</h1>
 
 
@@ -64,8 +63,8 @@
 <p>Using this wiki and the accompanying source code, the user should be able to develop a robust, customisable brushless ESC to meet their specific project demands.</p></markdown-widget>
         </div>
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
+
+***
 <h1>MOSFETs: An Introduction</h1>
 
 <p>Whether you have never used a MOSFET before, or simply need a quick summary to refresh your memory, this section should get you up to speed with using MOSFETs in your ESC design.</p>
@@ -124,9 +123,7 @@ http://dl.dropbox.com/u/6783818/Brushless/figures/powerstage.PNG
 <b>Figure 4. Three parallel half-bridges, used to drive a brushless motor.</b>https://code.google.com/p/qut-brushless-controller/wiki/references'&gt; <sup>[1]</sup></p></markdown-widget>
         </div>
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Basic Motor Theory</h1>
 
 <p>Brushed DC motors have seen extensive use since their invention in the early 19th century. They are cheap and easy to use, only needing a voltage source to operate. They work by changing the polarity of the rotor's electromagnets (commutating) at precisely the right time to achieve the most amount of torque and efficiency. Conductive "brushes" make constant contact with the rotor, which produce sparks, noise (both electrical and audible), and a considerable friction force, reducing efficiency.</p>
@@ -184,9 +181,7 @@ http://dl.dropbox.com/u/6783818/Brushless/figures/phasea.PNG
 <p>The phase is "floating" when neither of it's MOSFETs are switched on, and this is when the rotor position can be sensed. See Knowing When To Commutate.</p></markdown-widget>
         </div>
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 
 <h1>Knowing When To Commutate</h1>
 
@@ -248,8 +243,7 @@ http://dl.dropbox.com/u/6783818/Brushless/figures/bemf%26driving.PNG
         </div>
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
+***
 <h1>Required Tools And Equipment</h1>
 
 <p>There are a certain number of items you will need to build and program your ESC:</p>
@@ -284,9 +278,7 @@ http://dl.dropbox.com/u/6783818/Brushless/figures/bemf%26driving.PNG
   * MAX232 chip and a serial cable, to get debug information from the computer.</p></markdown-widget>
         </div>
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Hardware</h1>
 
 <p>This section will cover component selection, implementation, outline necessary sections of the circuit, and a brief section on safety. If using a commercial ESC, this section is not crucial, but it can help to understand the electrical circuits present on the board.</p></markdown-widget>
@@ -295,9 +287,7 @@ http://dl.dropbox.com/u/6783818/Brushless/figures/bemf%26driving.PNG
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Circuit Elements</h1>
 
 <p>An ESC is made up of smaller sub-circuits all working together to complete it's tasks. Some of these are optional, and the overall circuit can be broken down into a modular design. This section is of most use to someone building their own ESC rather than reprogramming a current model.</p>
@@ -377,9 +367,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Driving The MOSFETs</h1>
 
 <strong>CAUTION: Presented below are an active-low circuit for both high- and low-side switches. These cannot be used in conjunction with each other, because when no MCU high output is present to turn them off, both MOSFETs will be on at the same time, causing a short circuit in the power supply, and destroying both MOSFETs.</strong>
@@ -510,9 +498,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Safety Issues</h1>
 
 <p>The safety issues listed below are not so much human safety, as the voltages involved are usually quite low, and direct current, but more to protect your components from an early death.</p>
@@ -536,9 +522,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Software</h1>
 
 <p>This section covers software programming, setup, and initialisation. It is assumed that the user has basic AVR programming knowledge. If not, it is highly recommended to search for some beginner tutorials before undertaking a brushless ESC, it is quite a complex task.</p></markdown-widget>
@@ -552,9 +536,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Programming the MCU</h1>
 
 <p>To compile the code, you will need an avr-gcc compiler on your computer (for Windows, see <a href="http://winavr.sourceforge.net/">WinAVR</a>). In a console, navigate to the project folder which contains main.c and type "<code>make all</code>". The hex file will be compiled into the current folder. Load the hex file onto the AVR using avrdude (comes with WinAVR), or configuring your avrdude settings inside the Makefile for your programmer and chip, then typing "<code>make program</code>".</p>
@@ -573,9 +555,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Pin Definitions</h1>
 
 <p>Setting the correct pin definitions is very important, so you will want to check them multiple times to make sure they are correct. Once you are certain, you will not need to change them again unless you rearrange the pins for some reason. If you followed the example circuit, you won't have to change much, but you should still double check that everything matches up.</p>
@@ -597,9 +577,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>Motor Startup Tuning</h1>
 
 <p>Motors will behave differently depending on their size. Larger motors will have more inertia and require a different starting sequence. Follow the instructions below to tune the ESC for your motor:</p>
@@ -633,9 +611,7 @@ It is assumed you will have to knowledge to correctly connect these extras. Also
 
 
 
-<div ng-if="!wikiCtrl.error" class="maia-col-10 ng-scope">
-          <hr>
-
+***
 <h1>References</h1>
 
 <ol>
