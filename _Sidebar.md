@@ -1,8 +1,8 @@
 * [Home](#home)
 
-* [Preliminary Knowledge](#Preliminary Knowledge)
+* [Preliminary Knowledge](#preliminary-knowledge)
 
-  * [What Is An ESC?](#What Is An ESC?)
+  * [What Is An ESC?](#what-is-an-esc?)
   * [MOSFETs: An Introduction](#MOSFETs: An Introduction)
   * [Basic Motor Theory](#Basic Motor Theory)
   * [Knowing When To Commutate](#Knowing When To Commutate)
